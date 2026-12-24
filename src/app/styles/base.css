@@ -1,0 +1,201 @@
+/*
+ * Three colours: red, paper and graphite. Everything else is a tint or a shade of them.
+ * Light: you are on the page. Dark: you look at the page on a desk, under a lamp. The sheet stays paper in both.
+ */
+:root {
+  --red: #d3221a;
+  --paper: #fbfbf8;
+  --graphite: #26282d;
+
+  /* The ground is the page in the light theme and the desk in the dark one. */
+  --ground: var(--paper);
+  --text: var(--graphite);
+  --soft: #5a5c61;
+  --line: #c9cac9;
+  --accent: var(--red);
+  --cut: #b5b6b8;
+  --beam: transparent;
+
+  /* The sheet: a real page of paper with text on it. */
+  --sheet: var(--paper);
+  --sheet-text: var(--graphite);
+  --sheet-soft: #5f6166;
+  --sheet-line: #26282d;
+  --sheet-red: var(--red);
+  --sheet-cut: #929395;
+
+  /* The two loud sections. */
+  --red-page: var(--red);
+  --on-red: var(--paper);
+  --graphite-page: var(--graphite);
+  --on-graphite: #ecebe6;
+
+  --mark-ink: var(--accent);
+
+  --edge: clamp(18px, 2.8vw, 56px);
+
+  /* Springs, written as curves so that the browser can run them without a script. */
+  --spring: linear(0, 0.034, 0.117, 0.228, 0.351, 0.472, 0.586, 0.687, 0.774, 0.846, 0.903, 0.946, 0.979, 1.001, 1.016, 1.025, 1.029, 1.03, 1.029, 1.026, 1.023, 1.019, 1.015, 1.012, 1.009, 1.006, 1);
+  --swing: linear(0, 0.056, 0.194, 0.373, 0.561, 0.735, 0.882, 0.994, 1.071, 1.116, 1.134, 1.132, 1.117, 1.095, 1.069, 1.045, 1.023, 1.006, 0.994, 0.986, 0.982, 0.982, 0.983, 0.986, 0.989, 0.993, 1);
+  --glide: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root[data-theme="dark"] {
+  --ground: #1a1b1f;
+  --text: #ecebe6;
+  --soft: #a9a9a7;
+  --line: #45474d;
+  --accent: #ff6a5c;
+  --cut: #55575d;
+  --beam: #292b30;
+
+  --sheet: #ecebe6;
+  --sheet-soft: #55575c;
+  --sheet-red: #b41c15;
+  --sheet-cut: #85868a;
+
+  --red-page: #b01c15;
+  --on-red: #f6efe9;
+  --graphite-page: #26282d;
+}
+
+/* Marks on the sheet use the red of the light theme in both themes, because the sheet is always paper. */
+.on-sheet {
+  --mark-ink: var(--red);
+  --accent: var(--sheet-red);
+  --button: var(--sheet-text);
+  --button-text: var(--sheet);
+  --button-hover: var(--red);
+}
+
+@layer base {
+  html {
+    background: var(--ground);
+    color: var(--text);
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 96px;
+    /* Without this, the rule on the body would move up to the window, and things at the edge could be scrolled to. */
+    overflow-x: clip;
+  }
+
+  body {
+    position: relative;
+    margin: 0;
+    font: 500 16px/24px var(--font-interface), sans-serif;
+    font-feature-settings: "kern";
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--ground);
+  }
+
+  /* A focused control gets a thick red frame that keeps its distance, like a word circled with a ruler. */
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 60;
+  left: 12px;
+  top: -80px;
+  padding: 12px 18px;
+  background: var(--accent);
+  color: var(--ground);
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Buttons. A solid block of graphite for the main step, an underlined word for everything else. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  background: var(--button, var(--text));
+  color: var(--button-text, var(--ground));
+  font: 700 16px/20px var(--font-interface), sans-serif;
+  text-decoration: none;
+  transition: translate 180ms var(--glide), background-color 180ms;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--button-hover, var(--accent));
+}
+
+.button:active:not(:disabled) {
+  translate: 0 2px;
+}
+
+.button:disabled {
+  opacity: 0.5;
+}
+
+.text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: 700 16px/22px var(--font-interface), sans-serif;
+  text-align: left;
+  text-decoration: underline 2px;
+  text-underline-offset: 5px;
+  transition: text-decoration-thickness 160ms, text-underline-offset 160ms;
+}
+
+.text-button:hover:not(:disabled) {
+  text-decoration-thickness: 4px;
+  text-underline-offset: 4px;
+}
+
+.text-button:active:not(:disabled) {
+  text-underline-offset: 2px;
+}
+
+.text-button:disabled {
+  opacity: 0.45;
+  text-decoration-style: dotted;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}

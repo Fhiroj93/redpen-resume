@@ -1,0 +1,26 @@
+Junior Java Developer (0-1 years)
+Location: Bengaluru, Karnataka (Work from office)
+
+About us
+Kestrel Ledger builds billing software for small shops. We are a team of 40 people and we use AWS, Kubernetes and Kafka to serve 9,000 customers.
+
+What you will do
+- Write and test new features in Java and Spring Boot
+- Fix bugs reported by the support team
+- Write SQL queries and simple reports
+- Work with the front end team on REST APIs
+
+What you need
+- B.E/B.Tech/MCA, 2025 or 2026 batch
+- Good knowledge of Core Java, OOPS concepts and data structures
+- Basic understanding of SQL and MySQL
+- Familiar with Git
+- Good communication skills in English
+
+Good to have
+- Knowledge of React or Angular
+- Any internship or project experience
+- Docker
+
+Benefits
+Health insurance, free lunch, Python and Go training sessions every quarter

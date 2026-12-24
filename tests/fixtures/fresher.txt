@@ -1,0 +1,56 @@
+KARTHIK REDDY MALLELA
+Email: karthik.mallela@example.com | Mobile: 9876501234
+H.No 4-58, Gandhi Nagar, Guntur, Andhra Pradesh - 522006
+
+CAREER OBJECTIVE
+To obtain a challenging position in a reputed organization where I can utilize my skills and knowledge for the growth of the company as well as myself.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, 2022 - 2026
+Vignana Valley Institute of Technology, Guntur, CGPA: 7.8
+Intermediate (MPC), 2020 - 2022
+Sri Vidya Junior College, Guntur, 92%
+SSC, 2020
+Z.P. High School, Tenali, 9.5 GPA
+
+TECHNICAL SKILLS
+Languages: C, Java, Python, Javascript
+Web Technologies: HTML, CSS, ReactJS, NodeJS
+Database: MySql, MongoDB
+Tools: Git, Github, VS Code, MS Office
+
+PROJECTS
+Online Food Ordering System
+• Developed a web application for ordering food online
+• Used React for front end and Node for back end
+• Responsible for designing the database
+
+Attendance Management System using Face Recognition
+• In this project I have used Python and OpenCV to mark attendance automatically
+• Reduced the time taken for attendance from 10 minutes to 2 minutes for a class of 60 students
+
+INTERNSHIP
+Web Development Intern, Codeline Solutions, May 2025 - July 2025
+• Worked on the company website
+• Learned about REST API and Git
+• Involved in fixing bugs
+
+CERTIFICATIONS
+• Python for Everybody, Coursera
+• NPTEL course on Data Structures
+
+STRENGTHS
+Hard working, Quick learner, Team player, Positive attitude
+
+PERSONAL DETAILS
+Father's Name: M. Venkata Reddy
+Date of Birth: 14-08-2004
+Gender: Male
+Marital Status: Single
+Nationality: Indian
+Languages Known: Telugu, English, Hindi
+
+DECLARATION
+I hereby declare that the above mentioned information is true to the best of my knowledge.
+Place: Guntur
+Date:

@@ -1,0 +1,30 @@
+Jordan Ellis
+Product Manager
+Austin, TX | (512) 555-0148 | jordan.ellis@example.com | linkedin.com/in/jordanellis
+
+EXPERIENCE
+
+Senior Product Manager, Harbor Health
+March 2022 – Present
+• Own the patient scheduling product used by 410 clinics in 12 states.
+• Launched self-service rescheduling, which cut no-shows by 23% and saved clinics about 9,000 staff hours a year.
+• Run weekly research calls with nurses and front-desk staff, and turned the findings into the 2024 roadmap.
+• Grew mobile bookings from 18% to 47% of all appointments.
+
+Product Manager, Tandem Commerce
+July 2018 – February 2022
+• Led a team of 7 engineers and 2 designers to rebuild checkout, lifting conversion by 11%.
+• Priced and launched three subscription plans that brought in $2.4M in their first year.
+• Retired 14 unused features after analyzing two years of usage data, and support tickets fell by a third.
+
+Associate Product Manager, Tandem Commerce
+June 2016 – June 2018
+• Wrote specs and SQL reports for the seller tools team.
+• Organized a beta program with 60 sellers that caught 140 bugs before release.
+
+EDUCATION
+B.A. in Economics, University of Texas at Austin, 2012 – 2016
+
+SKILLS
+Product: Roadmaps, user research, pricing, A/B testing
+Data: SQL, Tableau, Amplitude

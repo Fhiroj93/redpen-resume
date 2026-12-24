@@ -1,0 +1,35 @@
+Priya Raghunathan
+Staff Software Engineer
+Bengaluru, India | +91 98450 11223 | priya.r@example.com | linkedin.com/in/priyaraghunathan | github.com/priyarag
+
+Summary
+Backend engineer with 11 years in payments and logistics. I design systems that keep working on the worst day of the year, and I grow the people who run them.
+
+Experience
+Staff Software Engineer, Ledgerline Payments
+Mar 2021 – Present
+• Lead the 9-person team that owns card settlement, moving ₹340 crore a day across 14 banks.
+• Rebuilt the settlement pipeline on Kafka and PostgreSQL, cutting end-of-day close from 5 hours to 38 minutes.
+• Set the reliability targets for 22 services and brought missed targets down from 31 to 4 a year.
+• Mentor six engineers, three of whom were promoted to senior in the last two years.
+
+Senior Software Engineer, Ledgerline Payments
+Jun 2018 – Feb 2021
+• Designed the refund service in Java and Spring Boot that now handles 1.2 million refunds a month.
+• Halved AWS spend on batch jobs by moving them to Kubernetes with autoscaling.
+• Introduced contract tests between 11 services, which ended a monthly run of failed releases.
+
+Software Engineer, Parcelway Logistics
+Jul 2015 – May 2018
+• Built the route planner used by 2,300 drivers, first in Python and later rewritten in Go.
+• Cut database load by 60% with better indexes and a Redis cache in front of the busiest queries.
+• Wrote the on-call handbook that new engineers still use in their first week.
+
+Skills
+Languages: Java, Go, Python, SQL
+Infrastructure: Kafka, PostgreSQL, Redis, Kubernetes, AWS, Terraform
+Practices: System design, incident response, contract testing
+
+Education
+B.E. in Computer Science, 2011 – 2015
+PES University, Bengaluru

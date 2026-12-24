@@ -1,0 +1,30 @@
+Resume
+FARHAN
+ QURESHI
+farhan.q@example.com
+  +91-90000 12345
+
+E X P E R I E N C E
+•
+Developed and maintained internal tools for the opera-
+tions team using Django and React, used daily by 120
+people in three cities
+•
+Worked closely with the design team to improve the check-
+out flow
+Software Developer  Bluepeak Systems  Jan 2023 – Present
+ Wrote unit tests for the billing module and raised coverage
+from 35% to 80%
+ Migrated 40 cron jobs to Celery
+
+E D U C A T I O N
+Bachelor of Engineering
+Mumbai University
+2018 – 2022
+
+S K I L L S
+Python
+Django
+React
+PostgreSQL
+Docker

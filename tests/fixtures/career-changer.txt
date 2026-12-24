@@ -1,0 +1,36 @@
+Meenakshi Sundaram
+Pune, Maharashtra | meenakshi.s@example.com | +91 99220 33445 | linkedin.com/in/meenakshisundaram-data
+
+SUMMARY
+Maths teacher moving into data analysis. Eight years of explaining numbers to people who did not like them, and one year of building dashboards for my school.
+
+PROJECTS
+School attendance dashboard, 2025
+• Built a Power BI dashboard from three years of attendance records for 1,150 students.
+• Found that absences doubled in the week after exams, and the school moved two holidays because of it.
+
+Rainfall and onion prices in Nashik, 2025
+• Cleaned 12 years of market data in Python and pandas and published the notebook on GitHub.
+• Showed that late rain explains about a third of the price jumps.
+
+EXPERIENCE
+Senior Mathematics Teacher
+Sahyadri Public School, Pune
+June 2017 - Present
+• Teach mathematics to 180 students a year in classes 9 to 12.
+• Raised the class 10 pass rate from 81% to 96% in three years.
+• Helped colleagues with Excel
+
+Mathematics Teacher
+Little Flower High School, Satara
+June 2015 - April 2017
+• Taught algebra and geometry to classes 8 and 9.
+
+SKILLS
+Data: Excel, SQL, Python, pandas, Power BI
+Teaching: Lesson planning, presentations, mentoring
+
+EDUCATION
+M.Sc Mathematics, Savitribai Phule Pune University, 2013 - 2015
+B.Ed, 2016
+Google Data Analytics Certificate, 2024

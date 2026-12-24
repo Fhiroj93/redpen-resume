@@ -1,0 +1,103 @@
+/* The pencil and everything it leaves on the page. */
+
+:root {
+  --pencil-wood: #e6e5df;
+  --pencil-wood-dark: #c9c8c3;
+  --pencil-lead: #d3221a;
+  --pencil-body: #d3221a;
+  --pencil-light: #e2564f;
+  --pencil-dark: #a31a14;
+  --pencil-shine: #f0a6a2;
+  --pencil-band: #fbfbf8;
+  --pencil-end: #26282d;
+  --pencil-print: #fbfbf8;
+  --pencil-shadow: rgb(38 40 45 / 0.17);
+}
+
+:root[data-theme="dark"] {
+  --pencil-shadow: rgb(0 0 0 / 0.3);
+}
+
+.pencil {
+  position: absolute;
+  z-index: 50;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms;
+}
+
+.pencil.is-visible {
+  opacity: 1;
+}
+
+/* On the red page the editor changes to a white pencil. */
+.pencil[data-ink="white"] {
+  --pencil-lead: #fbfbf8;
+  --pencil-body: #ecebe6;
+  --pencil-light: #fbfbf8;
+  --pencil-dark: #c9c8c3;
+  --pencil-shine: #ffffff;
+  --pencil-band: #26282d;
+  --pencil-print: #26282d;
+}
+
+.pencil-body,
+.pencil-shadow {
+  position: absolute;
+  left: -4px;
+  top: -12px;
+  transform-origin: 4px 12px;
+  will-change: transform;
+}
+
+.pencil svg {
+  display: block;
+  overflow: visible;
+}
+
+.pencil-print {
+  font: 800 5.4px var(--font-interface), sans-serif;
+  letter-spacing: 0.8px;
+  fill: var(--pencil-print);
+  opacity: 0.85;
+}
+
+/* The layer with the marks lies on top of the text and never catches a click. */
+.marks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.marks [data-shape="stet"] {
+  opacity: 0.55;
+}
+
+::highlight(struck) {
+  color: var(--sheet-cut);
+}
+
+::highlight(opened) {
+  background-color: rgb(211 34 26 / 0.13);
+}
+
+::highlight(unwritten) {
+  color: transparent;
+}
+
+/* A copy of a line with only its new words in red. It lies on the real line until the ink is dry. */
+.wet {
+  position: absolute;
+  color: transparent;
+  pointer-events: none;
+}
+
+.wet b {
+  color: var(--red);
+  font-weight: inherit;
+}

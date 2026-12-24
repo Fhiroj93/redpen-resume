@@ -1,0 +1,454 @@
+/* The two other views of the page: the clean copy with its downloads, and the page as software sees it. */
+
+.paper[data-view="clean"] {
+  min-height: 0;
+  padding: 0;
+  background: none;
+  outline: 0;
+}
+
+.print-page {
+  display: block;
+  width: 100%;
+  aspect-ratio: 595 / 842;
+  background: var(--sheet);
+  color: var(--graphite);
+  fill: currentColor;
+  outline: 1.5px solid var(--sheet-line);
+  outline-offset: -1.5px;
+  font-kerning: none;
+  font-variant-ligatures: none;
+  user-select: text;
+}
+
+.print-page + .print-page {
+  margin-top: 28px;
+}
+
+.clean-failed {
+  padding: 40px;
+}
+
+.download h1,
+.machine-side h1 {
+  margin: 0;
+  font: 900 clamp(46px, 4.6vw, 76px) / 0.92 var(--font-interface), sans-serif;
+  letter-spacing: -0.045em;
+}
+
+.download > p,
+.machine-side > p {
+  margin: 14px 0 0;
+  text-wrap: pretty;
+}
+
+.download-warning {
+  font-weight: 700;
+}
+
+.styles {
+  margin: 24px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.styles legend {
+  padding: 0 0 8px;
+  font-weight: 700;
+}
+
+.styles label {
+  position: relative;
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  align-items: baseline;
+  gap: 4px 12px;
+  padding: 10px 0 11px;
+  border-top: 1.5px solid var(--text);
+  cursor: pointer;
+}
+
+.styles strong {
+  font-size: 27px;
+  line-height: 32px;
+  text-decoration: underline 4px transparent;
+  text-underline-offset: 5px;
+  transition: text-decoration-color 180ms;
+}
+
+.styles span {
+  font-size: 15px;
+  line-height: 21px;
+}
+
+.styles input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.styles label:has(:checked) strong {
+  text-decoration-color: var(--accent);
+}
+
+.styles label:hover strong {
+  text-decoration-color: var(--line);
+}
+
+.styles label:has(:checked):hover strong {
+  text-decoration-color: var(--accent);
+}
+
+.styles label:has(:focus-visible) {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.styles [data-style="book"] strong {
+  font-family: var(--font-page), serif;
+  font-weight: 600;
+}
+
+.styles [data-style="news"] strong {
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.styles [data-style="letter"] strong {
+  font-family: Gelasio, Georgia, serif;
+  font-weight: 700;
+}
+
+.button.is-wide {
+  width: 100%;
+  min-height: 56px;
+  margin-top: 14px;
+  font-size: 18px;
+}
+
+.files {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.files li {
+  display: grid;
+  grid-template-columns: 10em 1fr;
+  align-items: baseline;
+  gap: 0 14px;
+}
+
+.files span {
+  font-size: 15px;
+  line-height: 21px;
+}
+
+.download-state:not(:empty) {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.paper[data-view="machine"] {
+  min-height: 0;
+  padding-right: 48px;
+}
+
+.machine-head h2 {
+  margin: 0;
+  font: 600 34px/38px var(--font-page), serif;
+  letter-spacing: -0.015em;
+}
+
+.machine-head p {
+  max-width: 60ch;
+  margin: 10px 0 0;
+}
+
+.machine-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin: 8px 0 20px;
+}
+
+.machine-choices button {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline 2px;
+  text-underline-offset: 5px;
+}
+
+.machine-choices button[aria-pressed="false"] {
+  text-decoration-color: transparent;
+}
+
+.machine-choices button[aria-pressed="true"] {
+  text-decoration: underline 4px var(--red);
+}
+
+.machine-choices button:hover {
+  color: var(--sheet-red);
+}
+
+.machine-body[data-map] {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.machine-map {
+  position: sticky;
+  top: 88px;
+  display: grid;
+  gap: 16px;
+}
+
+.machine-map svg {
+  display: block;
+  width: 100%;
+  outline: 1.5px solid var(--sheet-line);
+  fill: var(--sheet-soft);
+  font-family: var(--font-interface), sans-serif;
+}
+
+/* A broad, light line under the words, like a marker pen, so that the words stay readable. */
+.machine-map path {
+  fill: none;
+  stroke: var(--red);
+  stroke-opacity: 0.34;
+  stroke-width: 7;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: read-along 3.6s linear both;
+}
+
+@keyframes read-along {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.machine-text {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14.5px;
+  line-height: 21px;
+}
+
+.machine-text li {
+  padding: 3px 0;
+  border-top: 1px solid rgb(38 40 45 / 0.16);
+  overflow-wrap: anywhere;
+}
+
+.machine-text li[data-mixed] span + span {
+  margin-left: 6px;
+  padding-left: 8px;
+  border-left: 3px solid var(--red);
+}
+
+.machine-text .is-hidden-text {
+  text-decoration: line-through var(--red) 2px;
+}
+
+.machine-text .is-hidden-text em {
+  display: inline-block;
+  color: var(--sheet-red);
+  font-style: normal;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.fields {
+  margin: 22px 0 0;
+}
+
+.fields div {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1.5px solid var(--text);
+  overflow-wrap: anywhere;
+}
+
+.fields dt {
+  font-weight: 700;
+}
+
+.fields dd {
+  margin: 0;
+}
+
+.fields [data-missing] dd {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.machine-side h2 {
+  margin: 22px 0 4px;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+@media (max-width: 1080px) {
+  .download,
+  .machine-side {
+    padding-bottom: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .paper[data-view="clean"] {
+    border: 0;
+    padding: 0 var(--edge);
+  }
+
+  .paper[data-view="machine"] {
+    padding-right: 20px;
+  }
+
+  .machine-body[data-map] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .machine-map {
+    position: static;
+  }
+
+  .machine-head h2 {
+    font-size: 28px;
+    line-height: 32px;
+  }
+}
+
+/* The visitor's own AI, below the scores. */
+.ai {
+  margin-top: 8px;
+  padding: 14px 0 28px;
+  border-top: 1.5px solid var(--text);
+}
+
+.ai h2 {
+  margin: 0 0 6px;
+  font: 700 16px/24px var(--font-interface), sans-serif;
+}
+
+.ai p {
+  margin: 0 0 8px;
+  font-size: 15px;
+  line-height: 22px;
+  text-wrap: pretty;
+}
+
+.ai .button {
+  margin: 6px 18px 0 0;
+}
+
+.ai select,
+.ai-form input:not([type="checkbox"]) {
+  width: 100%;
+  min-height: 44px;
+  margin: 0 0 12px;
+  padding: 0 10px;
+  border: 1.5px solid var(--text);
+  border-radius: 0;
+  background: var(--ground);
+  color: var(--text);
+  font: 500 16px/24px var(--font-interface), sans-serif;
+}
+
+.ai p select {
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  padding: 0 2px;
+  border-width: 0 0 2px;
+  border-color: var(--accent);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.ai-form label {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 4px 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ai-form label a {
+  font-weight: 500;
+  text-decoration: underline 1.5px;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.ai-form label a:hover {
+  text-decoration-thickness: 3px;
+}
+
+.ai-form .ai-remember {
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+
+.ai-remember input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.ai [role="alert"] {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.ai .ai-report {
+  position: relative;
+  min-height: 22px;
+  margin: 14px 0 0;
+}
+
+/* While the model writes, a red line is drawn under the report again and again. */
+.ai-report[data-busy]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -8px;
+  height: 3px;
+  background: var(--accent);
+  transform-origin: 0 0;
+  animation: ai-line 1.7s var(--glide) infinite;
+}
+
+@keyframes ai-line {
+  0% {
+    transform: scaleX(0);
+  }
+  62% {
+    transform: scaleX(1);
+    clip-path: inset(0);
+  }
+  100% {
+    transform: scaleX(1);
+    clip-path: inset(0 0 0 100%);
+  }
+}

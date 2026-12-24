@@ -1,0 +1,826 @@
+Handling GST returns, TDS and monthly closing for 3 companies
+  Handle GST returns, TDS and monthly closing for 3 companies
+Responsible for co-ordination with external auditors
+  Coordinate with external auditors
+Manage petty cash and vendor payments
+  Managed petty cash and vendor payments
+Prepare monthly MIS reports for management and present to the directors
+  Prepare [number] monthly MIS reports for management and present to the directors
+Recieved award for best employee in 2021
+  Received award for best employee in 2021
+Tally ERP, Advanced Excel, GST, TDS, MIS Reporting, Payroll, SAP FICO, Bank Reconciliation, MS Word, Internet
+  Tally ERP, Advanced Excel, GST, TDS, MIS Reporting, Payroll, SAP FICO, Bank Reconciliation, MS Word
+Worked closely with the design team to improve the checkout flow
+  Improved the checkout flow with the design team
+Python, Django, React, PostgreSQL, Docker
+  Python, Django, React, PostgreSQL, Docker, Unit testing, Celery
+Used React for front end and Node for back end
+  Built the front end in React and the back end in Node
+Responsible for designing the database
+  Designed the database
+In this project I have used Python and OpenCV to mark attendance automatically
+  Marked attendance automatically with Python and OpenCV
+Worked on the company website
+  Built the company website
+Worked on the company website
+  Designed the company website
+Worked on the company website
+  Tested the company website
+Worked on the company website
+  Fixed the company website
+Involved in fixing bugs
+  Fixed bugs
+Involved in fixing bugs
+  Fixed bugs as part of a team of [number]
+Developed a web application for ordering food online
+  Developed a web application for ordering food online, used by [number] people
+In this project I have used Python and OpenCV to mark attendance automatically
+  Used Python and OpenCV to mark attendance automatically
+Languages: C, Java, Python, Javascript
+  Languages: C, Java, Python, JavaScript
+Tools: Git, Github, VS Code, MS Office
+  Tools: Git, Github, VS Code
+Web Technologies: HTML, CSS, ReactJS, NodeJS
+  Web Technologies: HTML, CSS, ReactJS, NodeJS, OpenCV, REST API
+To obtain a challenging position in a reputed organization where I can utilize my skills and knowledge for the growth of the company as well as myself.
+  Computer science student in the final year. Built an online food ordering system and an attendance management system with React, Node and Python. Looking for a [role] job from [month].
+Assisted the accounts team in preparing cash flow statements
+  Prepared cash flow statements
+Assisted the accounts team in preparing cash flow statements
+  Prepared cash flow statements as part of a team of [number]
+Was responsible for data entry in Tally
+  Entered data in Tally
+Looking for a challenging role in Finance where I can apply my analytical skills and contribute towards the success of the organization.
+  Looking for a challenging role in Finance where I can apply my analytical skills and contribute towards the success of the organisation.
+MS Excel, Tally Prime, Power BI, Financial Analysis, Communication, Leadership
+  MS Excel, Tally Prime, Power BI, Financial Analysis, Communication, Leadership, SPSS
+Looking for a challenging role in Finance where I can apply my analytical skills and contribute towards the success of the organization.
+  MBA student in the final year. Finance Intern at Vidarbha Agro Foods Ltd, using Tally and SPSS. Looking for a [role] job from [month].
+Operating CNC turning machines and checking dimensions with vernier and micrometer
+  Operate CNC turning machines and check dimensions with vernier and micrometer
+Setting tools and offsets for new jobs
+  Set tools and offsets for new jobs
+Maintaining daily production reports
+  Maintain daily production reports
+Assisted in maintenance of hydraulic press
+  Maintained the hydraulic press
+Assisted in maintenance of hydraulic press
+  Maintained the hydraulic press as part of a team of [number]
+Seeking a position in a reputed company where I can use my technical skills and grow with the organisation.
+  Machine Operator with 4 years of experience in CNC. [Your best result, with a number].
+Responsible for the care of critically ill patients in a 16 bed ICU
+  Care for critically ill patients in a 16 bed ICU
+Monitoring of vital signs and giving medication as per doctor orders
+  Monitor vital signs and give medication as per doctor orders
+Maintaining patient records in the hospital EHR system
+  Maintain patient records in the hospital EHR system
+Helped in reducing patient falls by introducing an hourly round
+  Reduced patient falls by introducing an hourly round
+Helped in reducing patient falls by introducing an hourly round
+  Reduced patient falls by introducing an hourly round as part of a team of [number]
+I handle a team of 12 sales executives across Mumbai and Thane.
+  Handle a team of 12 sales executives across Mumbai and Thane.
+I achieved 118% of the annual target in 2024.
+  Achieved 118% of the annual target in 2024.
+I was given the responsibility of opening 35 new dealer accounts.
+  Opened 35 new dealer accounts.
+We increased the sales of the region.
+  Increased the sales of the region.
+We increased the sales of the region.
+  Increased the sales of the region as part of a team of [number].
+Sales, Negotiation, Leadership, CRM, Excel, Powerpoint, Communication, Team work
+  Sales, Negotiation, Leadership, CRM, Excel, PowerPoint, Communication, Team work
+Infrastructure: Kafka, PostgreSQL, Redis, Kubernetes, AWS, Terraform
+  Infrastructure: Kafka, PostgreSQL, Redis, Kubernetes, AWS, Terraform, Spring Boot
+Handles 60 to 70 inbound calls daily for a UK telecom process
+  Handle 60 to 70 inbound calls daily for a UK telecom process
+Maintains CSAT score of 92% against target of 85%
+  Maintain CSAT score of 92% against target of 85%
+Resolved customer complaints regarding billing and network issues
+  Resolved [number] customer complaints regarding billing and network issues
+In this project I have used Python and OpenCV to mark attendance
+  Marked attendance with Python and OpenCV
+In this project I have used Python and OpenCV to mark attendance
+  Used Python and OpenCV to mark attendance
+C, Java, Python, Javascript, HTML, CSS, ReactJS, NodeJS, MySql, MongoDB, Git, Github, VS Code, MS Office
+  C, Java, Python, JavaScript, HTML, CSS, ReactJS, NodeJS, MySQL, MongoDB, Git, GitHub, VS Code, MS Office
+C, Java, Python, Javascript, HTML, CSS, ReactJS, NodeJS, MySql, MongoDB, Git, Github, VS Code, MS Office
+  C, Java, Python, Javascript, HTML, CSS, ReactJS, NodeJS, MySql, MongoDB, Git, Github, VS Code
+C, Java, Python, Javascript, HTML, CSS, ReactJS, NodeJS, MySql, MongoDB, Git, Github, VS Code, MS Office
+  C, Java, Python, Javascript, HTML, CSS, ReactJS, NodeJS, MySql, MongoDB, Git, Github, VS Code, MS Office, OpenCV, REST API
+C, Java, Python, Javascript, HTML, CSS, ReactJS, NodeJS, MySql, MongoDB, Git, Github, VS Code, MS Office
+  Languages: C, Java, Python, Javascript
+Responsible for packaging design of 14 food brands sold in 600 stores
+  Design packaging for 14 food brands sold in 600 stores
+Worked on social media posts
+  Wrote social media posts
+Worked on social media posts
+  Edited social media posts
+Worked on social media posts
+  Planned social media posts
+Worked on social media posts
+  Published social media posts
+Designed posters and menus for restaurants
+  Designed [number] posters and menus for restaurants
+Coordinated with printers
+  Coordinated with [number] printers
+Responsible for data entry of purchase orders in Tally
+  Enter purchase orders in Tally
+Maintaining stock register and office files
+  Maintain the stock register and office files
+Coordinate with vendors for timely delivery
+  Coordinate with [number] vendors for timely delivery
+Computer: MS Word, MS Excel, Tally, Internet
+  Computer: MS Word, MS Excel, Tally
+Used Excel to track the monthly budget of 3 departments
+  Tracked the monthly budget of 3 departments in Excel
+Used Tally for accounting
+  Kept the accounts in Tally
+Using Java and MySQL to store student records
+  Stored student records with Java and MySQL
+Utilized Figma for UI design and Photoshop for posters
+  Designed the UI in Figma and posters in Photoshop
+Utilized Figma for UI design and Photoshop for posters
+  Used Figma for UI design and Photoshop for posters
+Used Arduino and sensors to measure soil moisture
+  Measured soil moisture with Arduino and sensors
+Used SQL to find duplicate customer records
+  Found duplicate customer records with SQL
+Used Power BI for reports
+  Prepared reports in Power BI
+Used Selenium for testing
+  Tested [what] with Selenium
+Responsible for managing a team of 5 people
+  Managed a team of 5 people
+Responsible for the maintenance of 40 servers
+  Maintained 40 servers
+Responsible for daily cash handling
+  Handled cash daily
+Responsible for data entry in Tally
+  Entered data in Tally
+Responsible for customer service
+  Served customers
+Responsible for GST filing
+  Filed GST returns
+Responsible for maintaining the ward records and training new nurses
+  Maintained the ward records and trained new nurses
+Responsible for preparing bank reconciliation statements
+  Prepared bank reconciliation statements
+Responsible for recruitment and onboarding of staff
+  Recruited and onboarded staff
+Responsible for inventory
+  Counted inventory
+Responsible for inventory
+  Ordered inventory
+Responsible for inventory
+  Checked inventory
+Responsible for quality checks of incoming material
+  Checked the quality of incoming material
+Responsible for bug fixing and unit testing
+  Fixed bugs and wrote unit tests
+Responsible for front end development using React
+  Built the front end using React
+Responsible for the overall development of the mobile app
+  Developed the mobile app
+Was responsible for planning, scheduling and monitoring of projects
+  Planned, scheduled and monitored projects
+Responsible to handle customer queries
+  Handled customer queries
+In charge of petty cash
+  Managed petty cash
+In charge of petty cash
+  Counted petty cash
+In charge of petty cash
+  Recorded petty cash
+In charge of the college fest budget
+  Planned the college fest budget
+In charge of the college fest budget
+  Managed the college fest budget
+In charge of the college fest budget
+  Tracked the college fest budget
+Tasked with improving the page speed of the website
+  Improved the page speed of the website
+Assigned to the billing module
+  Built the billing module
+Assigned to the billing module
+  Designed the billing module
+Assigned to the billing module
+  Tested the billing module
+Assigned to the billing module
+  Fixed the billing module
+Entrusted with training of new joiners
+  Trained new joiners
+Duties included answering calls and booking appointments
+  Answered calls and booked appointments
+Key responsibilities included preparation of monthly reports
+  Prepared monthly reports
+My role was to test the app before each release
+  Tested the app before each release
+Looking after the store in the absence of the manager
+  Ran the store in the absence of the manager
+Looking after the store in the absence of the manager
+  Managed the store in the absence of the manager
+Had to prepare the daily sales report
+  Prepared the daily sales report
+Involved in requirement gathering and analysis
+  Gathered and analysed requirements
+Involved in requirement gathering and analysis
+  Gathered and analysed requirements as part of a team of [number]
+Involved in fixing bugs in the payment page
+  Fixed bugs in the payment page
+Involved in fixing bugs in the payment page
+  Fixed bugs in the payment page as part of a team of [number]
+Involved in the design and development of an inventory system
+  Designed and developed an inventory system
+Involved in the design and development of an inventory system
+  Designed and developed an inventory system as part of a team of [number]
+Involved in testing
+  Tested [what]
+Involved in testing
+  Tested [what] as part of a team of [number]
+Participated in code reviews
+  Reviewed code
+Participated in code reviews
+  Reviewed code as part of a team of [number]
+Participated in the annual sports meet and won a medal
+  Won a medal in the annual sports meet
+Part of the team that moved 12 services to AWS
+  Moved 12 services to AWS
+Part of the team that moved 12 services to AWS
+  Moved 12 services to AWS as part of a team of [number]
+Was part of a team that built the college website
+  Built the college website
+Was part of a team that built the college website
+  Built the college website as part of a team of [number]
+Contributed to the redesign of the home page
+  Redesigned the home page
+Contributed to the redesign of the home page
+  Redesigned the home page as part of a team of [number]
+Helped in organising college fest with 2000 people
+  Organised the college fest with 2000 people
+Helped in organising college fest with 2000 people
+  Organised the college fest with 2000 people as part of a team of [number]
+Helped the team in preparing the audit file
+  Prepared the audit file
+Helped the team in preparing the audit file
+  Prepared the audit file as part of a team of [number]
+Helped with stock counting at the end of the month
+  Counted stock at the end of the month
+Helped with stock counting at the end of the month
+  Counted stock at the end of the month as part of a team of [number]
+Helped to set up the new office network
+  Set up the new office network
+Helped to set up the new office network
+  Set up the new office network as part of a team of [number]
+Helped my manager to schedule interviews
+  Scheduled interviews for my manager
+Helped my manager to schedule interviews
+  Scheduled interviews for my manager as part of a team of [number]
+Assisted in teaching mathematics to class 8 students
+  Taught mathematics to class 8 students
+Assisted in teaching mathematics to class 8 students
+  Taught mathematics to class 8 students as part of a team of [number]
+Assisted with event management
+  Organised events
+Assisted with event management
+  Organised events as part of a team of [number]
+Supported the sales team in closing deals
+  Closed deals
+Supported the sales team in closing deals
+  Closed deals as part of a team of [number]
+Worked on customer complaints
+  Answered customer complaints
+Worked on customer complaints
+  Recorded customer complaints
+Worked on customer complaints
+  Resolved customer complaints
+Worked on customer complaints
+  Followed up on customer complaints
+Worked on SQL queries
+  Wrote SQL queries
+Worked on SQL queries
+  Tested SQL queries
+Worked on SQL queries
+  Improved SQL queries
+Worked on the login page
+  Built the login page
+Worked on the login page
+  Designed the login page
+Worked on the login page
+  Tested the login page
+Worked on the login page
+  Fixed the login page
+Worked on front end of the application
+  Built the front end of the application
+Worked on front end of the application
+  Designed the front end of the application
+Worked on front end of the application
+  Tested the front end of the application
+Worked on front end of the application
+  Fixed the front end of the application
+Worked on developing a chat application in Java
+  Developed a chat application in Java
+Worked on developing a chat application in Java
+  Developed a chat application in Java as part of a team of [number]
+Worked on improving the search results
+  Improved the search results
+Worked on improving the search results
+  Improved the search results as part of a team of [number]
+Worked on SAP
+  Prepared [what] in SAP
+Worked on tickets raised by customers
+  Answered tickets raised by customers
+Worked on tickets raised by customers
+  Resolved tickets raised by customers
+Worked on tickets raised by customers
+  Sorted tickets raised by customers
+Worked on tickets raised by customers
+  Closed tickets raised by customers
+Worked on data cleaning and visualization
+  Cleaned and visualised data
+Worked on data cleaning and visualization
+  Cleaned and visualised data as part of a team of [number]
+Worked on GST returns for 12 clients
+  Prepared GST returns for 12 clients
+Worked on GST returns for 12 clients
+  Checked GST returns for 12 clients
+Worked on GST returns for 12 clients
+  Filed GST returns for 12 clients
+Worked on Android and iOS apps
+  Built Android and iOS apps
+Worked on Android and iOS apps
+  Designed Android and iOS apps
+Worked on Android and iOS apps
+  Tested Android and iOS apps
+Worked on Android and iOS apps
+  Fixed Android and iOS apps
+Worked with the design team to improve checkout
+  Improved checkout with the design team
+Worked with customers
+  Served customers
+Worked with customers
+  Advised customers
+Worked with customers
+  Called customers
+Worked with customers
+  Welcomed customers
+Worked with React and Redux
+  Built [what] with React and Redux
+Worked with vendors to reduce the cost of packing material
+  Reduced the cost of packing material by working with vendors
+Worked in a team of 6 to build an e-commerce site
+  Built an e-commerce site in a team of 6
+Dealt with walk-in customers
+  Served walk-in customers
+Dealt with walk-in customers
+  Advised walk-in customers
+Dealt with walk-in customers
+  Called walk-in customers
+Dealt with walk-in customers
+  Welcomed walk-in customers
+Did the social media posts for the college club
+  Wrote the social media posts for the college club
+Did the social media posts for the college club
+  Edited the social media posts for the college club
+Did the social media posts for the college club
+  Planned the social media posts for the college club
+Did the social media posts for the college club
+  Published the social media posts for the college club
+Did data analysis using Python
+  Analysed data using Python
+Did data analysis using Python
+  Analysed data using Python as part of a team of [number]
+Handling GST returns, TDS and monthly closing for 3 companies
+  Handled GST returns, TDS and monthly closing for 3 companies
+Handling a team of 12 telecallers
+  Handled a team of 12 telecallers
+Handling customer queries on phone and email
+  Handled customer queries on phone and email
+Managing the front desk
+  Managed the front desk
+Maintenance of CNC machines
+  Maintained CNC machines
+Preparation of quotations and purchase orders
+  Prepared quotations and purchase orders
+Coordination with external auditors
+  Coordinated with external auditors
+Monitoring of vital signs and giving medicine on time
+  Monitored vital signs and gave medicine on time
+Planning and scheduling production
+  Planned and scheduled production
+Designing of jigs and fixtures using SolidWorks
+  Designed jigs and fixtures using SolidWorks
+Marketing of life insurance policies
+  Marketed life insurance policies
+Supervision of 15 workers on site
+  Supervised 15 workers on site
+Documentation of test results
+  Documented test results
+Troubleshooting network issues
+  Fixed network issues
+Data collection from 40 villages
+  Collected data from 40 villages
+Attending client calls daily
+  Answered client calls daily
+Handles the accounts of 3 companies
+  Handled the accounts of 3 companies
+Manages a team of 8 executives
+  Managed a team of 8 executives
+Develop and maintain the company website
+  Developed and maintained the company website
+Provide support to customers by phone
+  Provided support to customers by phone
+Ensure that all documents are filed on time
+  Ensured that all documents were filed on time
+Train new joiners on the billing software
+  Trained new joiners on the billing software
+I developed an Android app for attendance
+  Developed an Android app for attendance
+I have designed the database for the project
+  Designed the database for the project
+We developed a website for our college library
+  Developed a website for our college library
+We developed a website for our college library
+  Developed a website for our college library as part of a team of [number]
+We used Firebase for login
+  Built the login with Firebase
+I am handling the accounts of two shops
+  Handled the accounts of two shops
+I was the team leader of a group of 4 students
+  Led a group of 4 students
+Monthly reports were prepared for the board
+  Prepared monthly reports for the board
+Medicines were given to patients on time
+  Gave medicines to patients on time
+The website was developed using HTML, CSS and JavaScript
+  Developed the website using HTML, CSS and JavaScript
+Test cases were written and executed by me
+  Wrote and executed test cases
+Sales targets were achieved every quarter
+  Achieved sales targets every quarter
+All the invoices were checked before payment
+  Checked all the invoices before payment
+New employees are trained by me
+  Trained new employees
+Successfully completed all the given tasks
+  Successfully completed [number] tasks
+Successfully completed all the given tasks
+  Completed all the given tasks
+Developed a website
+  Developed a website used by [number] people
+Developed a mobile app for food delivery
+  Developed a mobile app for food delivery, used by [number] people
+Wrote test cases for the login module
+  Wrote [number] test cases for the login module
+Prepared reports for the management
+  Prepared [number] reports a month for the management
+Fixed bugs in the payment page
+  Fixed [number] bugs in the payment page
+Designed posters for restaurants
+  Designed [number] posters for restaurants
+Repaired machines on the shop floor
+  Repaired [number] machines on the shop floor
+Automated the salary slips
+  Automated the salary slips, saving [number] hours a week
+Answered customer calls
+  Answered [number] customer calls a day
+Conducted a workshop on robotics
+  Conducted a workshop on robotics for [number] people
+Improved the loading speed of the home page
+  Improved the loading speed of the home page by [number]%
+Reduced the cost of transport
+  Reduced the cost of transport by [number]%
+Collected data from farmers
+  Collected data from [number] farmers
+Trained a model to detect plant disease
+  Trained a model to detect plant disease with [number]% accuracy
+Organised a coding competition in the college
+  Organised a coding competition in the college for [number] people
+Cared for post surgery patients
+  Cared for [number] post surgery patients a shift
+Assembled PCB boards for the control unit
+  Assembled [number] PCB boards for the control unit
+Completed all tasks effectively and efficiently
+  Completed all tasks
+Handled walk-in customers on a daily basis
+  Handled [number] walk-in customers on a daily basis
+Handled walk-in customers on a daily basis
+  Handled walk-in customers daily
+Updated the stock register on a regular basis in order to avoid shortages
+  Updated the stock register regularly in order to avoid shortages
+Updated the stock register on a regular basis in order to avoid shortages
+  Updated the stock register on a regular basis to avoid shortages
+Tested the app with the help of Selenium
+  Tested the app with Selenium
+Successfully and efficiently managed the store
+  Efficiently managed the store
+Successfully and efficiently managed the store
+  Managed the store
+Responsible for hiring and training of delivery partners
+  Hired and trained delivery partners
+Responsible for the smooth running of the kitchen
+  Ran the kitchen
+Responsible for opening and closing the store
+  Opened and closed the store
+Responsible for writing and editing blog posts
+  Wrote and edited blog posts
+Responsible for the installation, testing and commissioning of solar panels
+  Installed, tested and commissioned solar panels
+Responsible for ordering supplies and managing the budget
+  Ordered supplies and managed the budget
+Responsible for updating the CRM and following up with leads
+  Updated the CRM and followed up with leads
+Responsible for conducting interviews and onboarding new staff
+  Conducted interviews and onboarded new staff
+Responsible for creating wireframes and prototypes in Figma
+  Created wireframes and prototypes in Figma
+Responsible for deployment of applications on AWS
+  Deployed applications on AWS
+Responsible for cleaning rooms and changing bed linen
+  Cleaned rooms and changed bed linen
+Responsible for driving the school bus
+  Drove the school bus
+Responsible for collecting blood samples from patients
+  Collected blood samples from patients
+Responsible for preparing lesson plans and assessing students
+  Prepared lesson plans and assessed students
+Responsible for reporting daily progress to the client
+  Reported daily progress to the client
+Responsible for quality assurance
+  Checked the quality of [what]
+Responsible for ensuring that all orders are packed correctly
+  Ensured that all orders were packed correctly
+Responsible for UI
+  Built the UI
+Responsible for UI
+  Designed the UI
+Responsible for UI
+  Tested the UI
+Responsible for UI
+  Fixed the UI
+Responsible for timely delivery of goods to 40 shops
+  Delivered goods on time to 40 shops
+Responsible for daily reporting of sales to the manager
+  Reported sales daily to the manager
+Responsible for maintaining good relations with clients
+  Maintained good relations with clients
+In charge of a team of 6 waiters
+  Led a team of 6 waiters
+In charge of a team of 6 waiters
+  Managed a team of 6 waiters
+In charge of a team of 6 waiters
+  Trained a team of 6 waiters
+Assigned to write test scripts for the payments team
+  Wrote test scripts for the payments team
+Involved in drafting contracts for vendors
+  Drafted contracts for vendors
+Involved in drafting contracts for vendors
+  Drafted contracts for vendors as part of a team of [number]
+Involved in the planning of the annual day
+  Planned the annual day
+Involved in the planning of the annual day
+  Planned the annual day as part of a team of [number]
+Participated in a national level robotics competition and secured second place
+  Secured second place in a national level robotics competition
+Contributed to improving the checkout flow
+  Improved the checkout flow
+Contributed to improving the checkout flow
+  Improved the checkout flow as part of a team of [number]
+Contributed to the development of the company app
+  Developed the company app
+Contributed to the development of the company app
+  Developed the company app as part of a team of [number]
+Helped the HR team with shortlisting candidates
+  Shortlisted candidates
+Helped the HR team with shortlisting candidates
+  Shortlisted candidates as part of a team of [number]
+Helped the marketing team to launch a new product
+  Launched a new product
+Helped the marketing team to launch a new product
+  Launched a new product as part of a team of [number]
+Helped reduce the electricity bill by 15%
+  Reduced the electricity bill by 15%
+Helped reduce the electricity bill by 15%
+  Reduced the electricity bill by 15% as part of a team of [number]
+Assisted in the preparation of tender documents
+  Prepared tender documents
+Assisted in the preparation of tender documents
+  Prepared tender documents as part of a team of [number]
+Worked on REST APIs in Node.js
+  Built REST APIs in Node.js
+Worked on REST APIs in Node.js
+  Designed REST APIs in Node.js
+Worked on REST APIs in Node.js
+  Tested REST APIs in Node.js
+Worked on REST APIs in Node.js
+  Fixed REST APIs in Node.js
+Worked on a mobile game in Unity
+  Built a mobile game in Unity
+Worked on a mobile game in Unity
+  Designed a mobile game in Unity
+Worked on a mobile game in Unity
+  Tested a mobile game in Unity
+Worked on a mobile game in Unity
+  Fixed a mobile game in Unity
+Worked on the design of a gear box
+  Designed a gear box
+Worked on the design of a gear box
+  Designed a gear box as part of a team of [number]
+Worked on automation of salary slips
+  Automated salary slips
+Worked on automation of salary slips
+  Automated salary slips as part of a team of [number]
+Worked on social media campaigns
+  Planned social media campaigns
+Worked on social media campaigns
+  Designed social media campaigns
+Worked on social media campaigns
+  Ran social media campaigns
+Worked on social media campaigns
+  Measured social media campaigns
+Worked on both front end and back end
+  Built both the front end and the back end
+Worked on both front end and back end
+  Designed both the front end and the back end
+Worked on both front end and back end
+  Tested both the front end and the back end
+Worked on both front end and back end
+  Fixed both the front end and the back end
+Worked on MySQL database
+  Designed the MySQL database
+Worked on MySQL database
+  Built the MySQL database
+Worked on MySQL database
+  Updated the MySQL database
+Worked on MySQL database
+  Cleaned the MySQL database
+Worked on client website using WordPress
+  Built a client website using WordPress
+Worked on client website using WordPress
+  Designed a client website using WordPress
+Worked on client website using WordPress
+  Tested a client website using WordPress
+Worked on client website using WordPress
+  Fixed a client website using WordPress
+Worked on responsive web pages
+  Built responsive web pages
+Worked on responsive web pages
+  Designed responsive web pages
+Worked on responsive web pages
+  Tested responsive web pages
+Worked on responsive web pages
+  Fixed responsive web pages
+Worked on data entry
+  Entered data
+Worked on data entry
+  Entered data as part of a team of [number]
+Worked on documentation
+  Prepared documentation
+Worked on documentation
+  Checked documentation
+Worked on documentation
+  Updated documentation
+Worked on bug fixes
+  Fixed bugs
+Worked on bug fixes
+  Fixed bugs as part of a team of [number]
+Worked on PCB design
+  Designed PCBs
+Worked on PCB design
+  Designed PCBs as part of a team of [number]
+Worked with Excel and Tally
+  Prepared [what] in Excel and Tally
+Worked with my team to finish the project before the deadline
+  Finished the project with my team before the deadline
+Worked with the sales team to increase revenue by 20% in 2023
+  Increased revenue by 20% in 2023 with the sales team
+Worked with doctors to prepare care plans for 20 patients
+  Prepared care plans with doctors for 20 patients
+Worked with Kubernetes
+  Ran [what] on Kubernetes
+Creating reports in Power BI and presenting them to the management
+  Created reports in Power BI and presented them to the management
+Taking care of elderly patients at home
+  Took care of elderly patients at home
+Taking classes for 10th standard students
+  Taught classes for 10th standard students
+Giving training to new employees
+  Trained new employees
+Doing data entry for the purchase department
+  Entered data for the purchase department
+Calling customers for loan recovery
+  Called customers for loan recovery
+Attending customers at the front desk
+  Served customers at the front desk
+Solving customer queries
+  Answered customer queries
+Following up with clients for payments
+  Followed up with clients for payments
+Visiting construction sites every week
+  Visited construction sites every week
+Preparing and serving food
+  Prepared and served food
+Conducting survey in rural areas
+  Conducted a survey in rural areas
+Posting journal entries
+  Posted journal entries
+Installation of CCTV cameras
+  Installed CCTV cameras
+Repairing of two wheelers
+  Repaired two wheelers
+Selection of vendors
+  Selected vendors
+Management of hostel mess
+  Managed the hostel mess
+Collection of payments from dealers
+  Collected payments from dealers
+Creation of marketing material
+  Created marketing material
+Handle all the bank related work
+  Handled all the bank related work
+Prepare salary sheets and submit PF returns
+  Prepared salary sheets and submitted PF returns
+Take orders from customers and serve food
+  Took orders from customers and served food
+Writes articles and edits videos for the channel
+  Wrote articles and edited videos for the channel
+Design and develop web pages
+  Designed and developed web pages
+Support customers over chat and email
+  Supported customers over chat and email
+Monitor servers and respond to alerts
+  Monitored servers and responded to alerts
+I led a team of 5 in the final year project
+  Led a team of 5 in the final year project
+I was selected for the state level cricket team
+  Selected for the state level cricket team
+I have completed my training at BHEL
+  Completed my training at BHEL
+I was awarded best student in 2022
+  Awarded best student in 2022
+I handle customer calls and update the records
+  Handled customer calls and updated the records
+I was in charge of the canteen
+  Ran the canteen
+I was in charge of the canteen
+  Managed the canteen
+I used to teach poor children on weekends
+  Taught poor children on weekends
+We made a line following robot
+  Made a line following robot
+We made a line following robot
+  Made a line following robot as part of a team of [number]
+My role was to collect data from villages
+  Collected data from villages
+Data was collected from 200 students
+  Collected data from 200 students
+The database was designed and implemented by me in MySQL
+  Designed and implemented the database in MySQL
+A model was trained to predict house prices
+  Trained a model to predict house prices
+The work was completed before the deadline
+  Completed the work before the deadline
+Built an app
+  Built an app used by [number] people
+Made a website for my uncle's shop
+  Made a website for my uncle's shop, used by [number] people
+Created a dashboard to track expenses
+  Created a dashboard to track expenses, used by [number] people
+Developed REST APIs for the mobile app
+  Developed [number] REST APIs for the mobile app
+Wrote articles for the college magazine
+  Wrote [number] articles a month for the college magazine
+Prepared salary sheets for all the staff
+  Prepared [number] salary sheets for all the staff
+Processed loan applications
+  Processed [number] loan applications
+Taught science to children in the village
+  Taught science to [number] children in the village
+Trained customers to use the app
+  Trained [number] customers to use the app
+Led the design team
+  Led the [number]-person design team
+Led a team during the college fest
+  Led a team of [number] during the college fest
+Reduced patient waiting time in the clinic
+  Reduced patient waiting time by [number]% in the clinic
+Increased the followers of the Instagram page
+  Increased the followers of the Instagram page by [number]%
+Automated the backup of databases using shell scripts
+  Automated the backup of databases using shell scripts, saving [number] hours a week
+Delivered parcels in Vijayawada
+  Delivered [number] parcels a day in Vijayawada
+Packed orders for online customers
+  Packed [number] orders a day for online customers
+Cooked meals for a hostel
+  Cooked [number] meals for a hostel
+Interviewed candidates for sales jobs
+  Interviewed [number] candidates for sales jobs
+Edited videos for a YouTube channel
+  Edited [number] videos for a YouTube channel
+Translated documents from Telugu to English
+  Translated [number] documents from Telugu to English
+Organised blood donation camps
+  Organised [number] blood donation camps
+Hosted the annual day
+  Hosted the annual day for [number] people

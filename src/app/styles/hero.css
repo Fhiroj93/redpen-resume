@@ -1,0 +1,233 @@
+/* The first screen. One headline as large as the window allows, and a blank sheet that is the tool. */
+.start {
+  --size: min(15.6vw, 25.2svh);
+  --sheet-w: clamp(330px, 34vw, 540px);
+  --sheet-top: calc(72px + var(--size) * 1.96);
+  position: relative;
+  min-height: max(100svh, 560px);
+  overflow: clip;
+  color: var(--text);
+}
+
+/* The sheet lies across the edge between the first screen and the ink. */
+.start:has(+ .junction[data-live]) {
+  overflow: visible;
+}
+
+.headline {
+  position: relative;
+  margin: 0;
+  padding: 72px 0 0 calc(var(--edge) - 0.045em);
+  font: 900 var(--size) / 0.86 var(--font-interface), sans-serif;
+  letter-spacing: -0.05em;
+}
+
+.headline [data-line] {
+  display: block;
+  width: max-content;
+  transition: color 420ms;
+}
+
+.headline [data-line][data-cut] {
+  color: var(--cut);
+}
+
+.start-lede {
+  position: absolute;
+  left: calc(var(--edge) + var(--size) * 2.36);
+  top: calc(72px + var(--size) * 1.93);
+  width: calc(100vw - var(--edge) * 2 - var(--sheet-w) - var(--size) * 2.36 - 44px);
+  max-width: 25em;
+  margin: 0;
+  font-size: clamp(16px, 1.32vw, 22px);
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+
+/* The light of the lamp ends behind the sheet, so its lower edge is never seen. */
+.beam {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background: var(--beam);
+  clip-path: polygon(
+    calc(100% - var(--edge) - 62px) 60px,
+    calc(100% - var(--edge) - 24px) 78px,
+    calc(100% - var(--edge) - 30px) calc(var(--sheet-top) + 60px),
+    calc(100% - var(--edge) - var(--sheet-w) + 26px) calc(var(--sheet-top) + 90px)
+  );
+}
+
+.blank-sheet {
+  position: absolute;
+  z-index: 2;
+  right: var(--edge);
+  top: var(--sheet-top);
+  width: var(--sheet-w);
+  min-height: calc(var(--sheet-w) * 1.32);
+  padding: clamp(24px, 2.7vw, 44px);
+  background: var(--sheet);
+  color: var(--sheet-text);
+  outline: 1.5px solid var(--sheet-line);
+  outline-offset: -1.5px;
+  rotate: -3deg;
+  transition: rotate 480ms var(--spring), translate 480ms var(--spring);
+  view-transition-class: paper;
+}
+
+.blank-sheet:hover {
+  rotate: -2.2deg;
+}
+
+.blank-sheet[data-mode="dragging"],
+.blank-sheet[data-mode="reading"] {
+  rotate: 0deg;
+  translate: 0 -26px;
+}
+
+.blank-sheet[data-mode="pasting"] {
+  rotate: 0deg;
+  translate: 0 calc(var(--sheet-top) * -1 + 104px);
+}
+
+.blank-sheet h2 {
+  margin: 0;
+  font: 600 clamp(27px, 2.5vw, 40px) / 1.12 var(--font-page), serif;
+  letter-spacing: -0.015em;
+  overflow-wrap: anywhere;
+}
+
+.blank-sheet p {
+  margin: 10px 0 0;
+  max-width: 34em;
+}
+
+.blank-sheet .button {
+  margin-top: 20px;
+}
+
+.blank-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 26px;
+  margin-top: 12px;
+}
+
+/* An empty place for the pencil, so that it never lies on words. */
+.blank-rest {
+  display: block;
+  width: 1px;
+  margin: 34px 0 44px 4%;
+}
+
+.blank-trouble {
+  margin-top: 12px;
+}
+
+.blank-trouble strong {
+  color: var(--sheet-red);
+}
+
+.blank-paste {
+  display: flex;
+  flex-direction: column;
+}
+
+.blank-paste label {
+  font: 600 clamp(27px, 2.5vw, 40px) / 1.12 var(--font-page), serif;
+}
+
+.blank-paste textarea {
+  height: clamp(220px, 44svh, 460px);
+  margin-top: 14px;
+  padding: 14px 16px;
+  border: 1.5px solid var(--sheet-line);
+  background: transparent;
+  color: inherit;
+  font: 400 16px/24px var(--font-page), serif;
+  resize: none;
+}
+
+.blank-paste textarea::placeholder {
+  color: var(--sheet-soft);
+}
+
+.blank-paste .button {
+  margin-top: 0;
+}
+
+/* Four corners drawn around the sheet while a file is held over the window. */
+.blank-sheet::after {
+  content: "";
+  position: absolute;
+  inset: -16px;
+  pointer-events: none;
+  background:
+    linear-gradient(var(--red) 0 0) 0 0 / 34px 4px,
+    linear-gradient(var(--red) 0 0) 0 0 / 4px 34px,
+    linear-gradient(var(--red) 0 0) 100% 0 / 34px 4px,
+    linear-gradient(var(--red) 0 0) 100% 0 / 4px 34px;
+  background-repeat: no-repeat;
+  opacity: 0;
+  scale: 1.05;
+  transition: opacity 160ms, scale 380ms var(--spring);
+}
+
+.blank-sheet[data-mode="dragging"]::after {
+  opacity: 1;
+  scale: 1;
+}
+
+.attention {
+  position: absolute;
+  z-index: 45;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .start {
+    --size: min(16.1vw, 15svh);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    padding-bottom: 72px;
+  }
+
+  .headline {
+    padding-top: 64px;
+  }
+
+  .start-lede {
+    position: static;
+    width: auto;
+    max-width: 30em;
+    padding: 20px var(--edge) 0;
+    font-size: 17px;
+    line-height: 25px;
+  }
+
+  .blank-sheet {
+    position: relative;
+    right: auto;
+    top: auto;
+    width: auto;
+    min-height: 0;
+    margin: 30px calc(var(--edge) + 4px) 0;
+    padding: 26px 24px 40px;
+    rotate: -1.6deg;
+  }
+
+  .blank-sheet[data-mode="pasting"] {
+    translate: 0 0;
+  }
+
+  .beam {
+    display: none;
+  }
+}

@@ -1,0 +1,367 @@
+Used React for front end and Node for back end
+In this project I have used Python and OpenCV to mark attendance
+Used Excel to track the monthly budget of 3 departments
+Used Tally for accounting
+Using Java and MySQL to store student records
+Utilized Figma for UI design and Photoshop for posters
+Used Arduino and sensors to measure soil moisture
+Used SQL to find duplicate customer records
+Used Power BI for reports
+Used Selenium for testing
+Responsible for managing a team of 5 people
+Responsible for the maintenance of 40 servers
+Responsible for daily cash handling
+Responsible for data entry in Tally
+Responsible for customer service
+Responsible for customer support and complaints
+Responsible for GST filing
+Responsible for sales
+Responsible for sales and marketing of FMCG products in Nellore
+Responsible for maintaining the ward records and training new nurses
+Responsible for preparing bank reconciliation statements
+Responsible for night shift operations
+Responsible for social media
+Responsible for all activities related to production
+Responsible for recruitment and onboarding of staff
+Responsible for inventory
+Responsible for quality checks of incoming material
+Responsible for bug fixing and unit testing
+Responsible for front end development using React
+Responsible for the overall development of the mobile app
+Was responsible for planning, scheduling and monitoring of projects
+Responsible to handle customer queries
+In charge of petty cash
+In charge of the college fest budget
+Tasked with improving the page speed of the website
+Assigned to the billing module
+Entrusted with training of new joiners
+Duties included answering calls and booking appointments
+Key responsibilities included preparation of monthly reports
+My role was to test the app before each release
+Looking after the store in the absence of the manager
+Had to prepare the daily sales report
+Involved in requirement gathering and analysis
+Involved in fixing bugs in the payment page
+Involved in the design and development of an inventory system
+Involved in testing
+Involved in client meetings
+Participated in code reviews
+Participated in inter college cricket tournament
+Participated in the annual sports meet and won a medal
+Participated in blood donation camp
+Took part in a 24 hour hackathon
+Part of the team that moved 12 services to AWS
+Was part of a team that built the college website
+Contributed to the redesign of the home page
+Contributed to open source projects
+Helped in organising college fest with 2000 people
+Helped the team in preparing the audit file
+Helped customers find the right product
+Helped colleagues with Excel
+Helped teachers with exam papers
+Helped with stock counting at the end of the month
+Helped to set up the new office network
+Helped my manager to schedule interviews
+Assisted doctors in various procedures
+Assisted in teaching mathematics to class 8 students
+Assisted the senior accountant in tax audit
+Assisted with event management
+Supported the sales team in closing deals
+Worked on customer complaints
+Worked on SQL queries
+Worked on various projects
+Worked on a project for smart parking using IoT
+Worked on the login page
+Worked on front end of the application
+Worked on UI/UX
+Worked on developing a chat application in Java
+Worked on improving the search results
+Worked on machine learning models
+Worked on live projects
+Worked on SAP
+Worked on tickets raised by customers
+Worked on data cleaning and visualization
+Worked on GST returns for 12 clients
+Worked on the night shift
+Worked on Android and iOS apps
+Worked with the design team to improve checkout
+Worked with the marketing team
+Worked with customers
+Worked with React and Redux
+Worked with vendors to reduce the cost of packing material
+Worked with a team of 4 people
+Worked closely with doctors and families
+Worked in a team of 6 to build an e-commerce site
+Worked in Agile environment
+Worked in the accounts department
+Worked for three clients
+Worked as a volunteer in the blood donation camp
+Worked under the senior engineer
+Dealt with walk-in customers
+Did the social media posts for the college club
+Did data analysis using Python
+Learned about REST API and Git
+Learned how to use a lathe machine
+Learnt teamwork and time management
+Gained knowledge of PLC programming
+Gained hands-on experience in cyber security tools
+Exposure to production environment
+Good knowledge of embedded C
+Handling GST returns, TDS and monthly closing for 3 companies
+Handling a team of 12 telecallers
+Handling customer queries on phone and email
+Managing the front desk
+Maintenance of CNC machines
+Preparation of quotations and purchase orders
+Coordination with external auditors
+Co-ordination between sales team and production
+Monitoring of vital signs and giving medicine on time
+Planning and scheduling production
+Designing of jigs and fixtures using SolidWorks
+Teaching mathematics to classes 8 to 10
+Marketing of life insurance policies
+Supervision of 15 workers on site
+Documentation of test results
+Troubleshooting network issues
+Billing and invoicing
+Data collection from 40 villages
+Attending client calls daily
+Manage petty cash and travel claims
+Handles the accounts of 3 companies
+Manages a team of 8 executives
+Develop and maintain the company website
+Report to the branch manager
+Provide support to customers by phone
+Ensure that all documents are filed on time
+Train new joiners on the billing software
+I developed an Android app for attendance
+I have designed the database for the project
+We developed a website for our college library
+We used Firebase for login
+I am handling the accounts of two shops
+I was the team leader of a group of 4 students
+Monthly reports were prepared for the board
+Attendance is marked by scanning the face of the student
+Medicines were given to patients on time
+The website was developed using HTML, CSS and JavaScript
+Test cases were written and executed by me
+The project was guided by Dr. Rao
+Sales targets were achieved every quarter
+All the invoices were checked before payment
+New employees are trained by me
+Successfully completed all the given tasks
+Developed a website
+Developed a mobile app for food delivery
+Wrote test cases for the login module
+Prepared reports for the management
+Fixed bugs in the payment page
+Designed posters for restaurants
+Repaired machines on the shop floor
+Automated the salary slips
+Answered customer calls
+Conducted a workshop on robotics
+Managed the social media accounts of the college
+Improved the loading speed of the home page
+Reduced the cost of transport
+Collected data from farmers
+Trained a model to detect plant disease
+Organised a coding competition in the college
+Cared for post surgery patients
+Assembled PCB boards for the control unit
+Sold home loans in two districts
+Completed all tasks effectively and efficiently
+Handled walk-in customers on a daily basis
+Updated the stock register on a regular basis in order to avoid shortages
+Tested the app with the help of Selenium
+Successfully and efficiently managed the store
+Responsible for hiring and training of delivery partners
+Responsible for the smooth running of the kitchen
+Responsible for food safety and hygiene
+Responsible for opening and closing the store
+Responsible for writing and editing blog posts
+Responsible for the installation, testing and commissioning of solar panels
+Responsible for site supervision and labour management
+Responsible for ordering supplies and managing the budget
+Responsible for updating the CRM and following up with leads
+Responsible for conducting interviews and onboarding new staff
+Responsible for creating wireframes and prototypes in Figma
+Responsible for deployment of applications on AWS
+Responsible for backup and recovery
+Responsible for cleaning rooms and changing bed linen
+Responsible for driving the school bus
+Responsible for collecting blood samples from patients
+Responsible for preparing lesson plans and assessing students
+Responsible for reporting daily progress to the client
+Responsible for quality assurance
+Responsible for ensuring that all orders are packed correctly
+Responsible for vendor management and negotiation
+Responsible for UI
+Responsible for the entire project
+Responsible for timely delivery of goods to 40 shops
+Responsible for daily reporting of sales to the manager
+Responsible for maintaining good relations with clients
+Responsible for all kinds of office work
+In charge of a team of 6 waiters
+In charge of the night shift
+Looked after 12 children between the ages of 3 and 5
+Assigned to write test scripts for the payments team
+Involved in drafting contracts for vendors
+Involved in lab experiments
+Involved in the planning of the annual day
+Involved in market research and surveys
+Involved in the recruitment process
+Involved in production planning and control
+Involved in all phases of the software development life cycle
+Actively involved in college cultural activities
+Participated in a national level robotics competition and secured second place
+Participated in daily stand-up meetings
+Participated in tree plantation drive organised by NSS
+Took part in a workshop on machine learning
+Contributed to improving the checkout flow
+Contributed to a 20% increase in sales
+Contributed to the development of the company app
+Helped the HR team with shortlisting candidates
+Helped students with their doubts
+Helped patients to walk after surgery
+Helped my father run our shop
+Helped the marketing team to launch a new product
+Helped in the kitchen
+Helped reduce the electricity bill by 15%
+Helped old people in the village to fill in bank forms
+Assisted customers at the billing counter
+Assisted in the preparation of tender documents
+Assisted the site engineer
+Assisted with research on battery materials
+Supported 300 users on the help desk
+Supported the finance team with monthly closing
+Worked on REST APIs in Node.js
+Worked on a mobile game in Unity
+Worked on the design of a gear box
+Worked on automation of salary slips
+Worked on SEO
+Worked on social media campaigns
+Worked on both front end and back end
+Worked on MySQL database
+Worked on client website using WordPress
+Worked on responsive web pages
+Worked on data entry
+Worked on documentation
+Worked on bug fixes
+Worked on PCB design
+Worked on the assembly line
+Worked on site
+Worked with doctors
+Worked with Excel and Tally
+Worked with my team to finish the project before the deadline
+Worked with the sales team to increase revenue by 20% in 2023
+Worked with doctors to prepare care plans for 20 patients
+Worked with Kubernetes
+Worked in a call centre
+Worked in the stores department
+Worked in rotational shifts
+Worked as a part time delivery partner
+Worked for a local newspaper
+Dealt with customer complaints and refunds
+Did internship at a software company
+Did a project on water quality
+Did night duty in the ICU
+Learned to manage time
+Learned Python and built a to-do app
+Gained experience in Kotlin
+Got exposure to agile methodology
+Knowledge of accounting standards
+Creating reports in Power BI and presenting them to the management
+Taking care of elderly patients at home
+Taking classes for 10th standard students
+Giving training to new employees
+Doing data entry for the purchase department
+Calling customers for loan recovery
+Attending customers at the front desk
+Solving customer queries
+Following up with clients for payments
+Visiting construction sites every week
+Preparing and serving food
+Conducting survey in rural areas
+Posting journal entries
+Checking the quality of raw material and reporting defects
+Installation of CCTV cameras
+Repairing of two wheelers
+Selection of vendors
+Management of hostel mess
+Collection of payments from dealers
+Creation of marketing material
+Stock audit of 12 branches
+Client relationship management
+Event management
+Inventory control and order processing
+Ability to work in a team
+Handle all the bank related work
+Prepare salary sheets and submit PF returns
+Coordinate with vendors and track deliveries
+Take orders from customers and serve food
+Answers phone calls and books appointments
+Writes articles and edits videos for the channel
+Design and develop web pages
+Support customers over chat and email
+Manage inventory, order stock and train staff
+Monitor servers and respond to alerts
+I led a team of 5 in the final year project
+I was selected for the state level cricket team
+I am pursuing my final year of engineering
+I have completed my training at BHEL
+I was awarded best student in 2022
+I handle customer calls and update the records
+I was in charge of the canteen
+I used to teach poor children on weekends
+We made a line following robot
+We were given a task to build a chatbot
+My role was to collect data from villages
+My responsibilities included billing and customer service
+Data was collected from 200 students
+Various events were organised by the club
+The app is used by 300 students
+The system detects faces and marks attendance
+The database was designed and implemented by me in MySQL
+A model was trained to predict house prices
+Payments are processed on time
+Orders were packed and delivered daily
+The work was completed before the deadline
+Our team won the first prize
+Built an app
+Designed a logo for a bakery
+Made a website for my uncle's shop
+Created a dashboard to track expenses
+Developed REST APIs for the mobile app
+Implemented login with Firebase
+Wrote articles for the college magazine
+Prepared salary sheets for all the staff
+Processed loan applications
+Sold clothes in a busy store
+Taught science to children in the village
+Trained new staff on the billing machine
+Trained customers to use the app
+Led the design team
+Led a team during the college fest
+Managed our clients in Pune
+Managed a store
+Increased sales by calling old customers
+Improved the user interface of the website
+Reduced patient waiting time in the clinic
+Increased the followers of the Instagram page
+Automated the backup of databases using shell scripts
+Delivered parcels in Vijayawada
+Packed orders for online customers
+Cooked meals for a hostel
+Drove a school bus
+Assembled bicycles
+Interviewed candidates for sales jobs
+Edited videos for a YouTube channel
+Translated documents from Telugu to English
+Organised blood donation camps
+Hosted the annual day
+Raised funds for flood relief
+Volunteered at an old age home
+Presented a paper on solar energy at a national conference
+Won first prize in a coding contest
+Completed a course on digital marketing
+Represented the college in volleyball

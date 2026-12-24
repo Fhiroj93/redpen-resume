@@ -1,0 +1,58 @@
+/* The colophon: the last page, with the sign for "end of story". */
+.colophon {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 4fr);
+  gap: 32px 5vw;
+  align-items: end;
+  padding: clamp(72px, 10vw, 150px) var(--edge) 56px;
+}
+
+.colophon-end {
+  margin: 0 0 -0.14em;
+  color: var(--accent);
+  font: 400 clamp(110px, 17vw, 260px) / 0.8 var(--font-hand), cursive;
+  white-space: nowrap;
+}
+
+.colophon-text {
+  display: grid;
+  gap: 14px;
+  max-width: 34ch;
+}
+
+.colophon-text p {
+  margin: 0;
+}
+
+.colophon-text a,
+.colophon-links a {
+  text-decoration: underline 1.5px;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+.colophon-text a:hover,
+.colophon-links a:hover {
+  text-decoration-thickness: 3px;
+}
+
+.colophon-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 24px;
+}
+
+.colophon-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .colophon {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+}

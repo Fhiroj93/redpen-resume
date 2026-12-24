@@ -1,0 +1,19 @@
+Data Analyst
+Remote, United States
+
+Who you are
+You turn messy data into decisions. You have 2-4 years of experience in analytics, and you are comfortable presenting to executives.
+
+You bring
+• Advanced SQL (window functions, CTEs)
+• Python (pandas) or R
+• A BI tool: Tableau, Looker or Power BI
+• Experience designing A/B tests
+• Statistics fundamentals
+
+Bonus points
+• dbt, Airflow or Snowflake
+• Experience at a subscription company
+
+About the role
+You will report to the Head of Data and work with product managers every day.

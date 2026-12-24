@@ -1,0 +1,17 @@
+We are looking for a Senior Backend Engineer to join our payments team in Berlin or remote (EU time zones).
+
+You will own services that move money. That means designing APIs, reviewing the work of others and being on call one week in six.
+
+Requirements:
+5+ years of experience building backend systems in Go, Java or Kotlin
+Strong experience with PostgreSQL and Redis
+Experience with Kafka or another message queue
+Production experience with Kubernetes and Terraform on AWS or GCP
+You write clear documents
+
+Nice to have:
+Experience with payment systems (PCI DSS)
+Python for scripting
+Prometheus and Grafana
+
+We offer 30 days of holiday and a budget for learning. We are an equal opportunity employer.

@@ -1,0 +1,324 @@
+/* Below the tool: the ink that soaks into the page, the red page, and the graphite section. */
+
+/* Without WebGL this has no height, and the two sections meet at a hard edge. */
+.junction {
+  position: relative;
+}
+
+.junction[data-live] {
+  height: max(62svh, 380px);
+}
+
+/* The ink is in the paper, so it lies behind the words and behind the sheet. */
+.junction canvas {
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+main:has(> .desk) .junction {
+  display: none;
+}
+
+.red-page {
+  --mark-ink: var(--on-red);
+  --accent: var(--on-red);
+  --sheet-cut: color-mix(in srgb, var(--on-red) 58%, var(--red-page));
+  --rule: color-mix(in srgb, var(--on-red) 48%, var(--red-page));
+  position: relative;
+  padding: clamp(72px, 9vw, 150px) var(--edge) clamp(80px, 9vw, 150px);
+  background: var(--red-page);
+  color: var(--on-red);
+}
+
+.red-page ::selection {
+  background: var(--on-red);
+  color: var(--red-page);
+}
+
+.red-say {
+  max-width: 10.6em;
+  margin: 0 0 clamp(56px, 7vw, 120px) -0.04em;
+  font: 900 clamp(43px, 8.4vw, 168px) / 0.96 var(--font-interface), sans-serif;
+  letter-spacing: -0.045em;
+  text-wrap: pretty;
+}
+
+.chart {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chart li {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 3fr) minmax(0, 4.4fr);
+  gap: 0 clamp(24px, 3vw, 56px);
+  align-items: baseline;
+  padding: 22px 0 30px;
+  border-top: 1.5px solid var(--rule);
+}
+
+.chart li[data-roomy] {
+  padding-top: 52px;
+}
+
+.chart p {
+  margin: 0;
+}
+
+.chart-line {
+  font: 500 clamp(25px, 2.4vw, 46px) / 1.42 var(--font-page), serif;
+  letter-spacing: -0.012em;
+  overflow-wrap: anywhere;
+}
+
+.chart-hand,
+.red-page .insert {
+  color: var(--on-red);
+  font: 400 clamp(33px, 3.1vw, 54px) / 1 var(--font-hand), cursive;
+}
+
+.chart-hand:not([data-done]) [data-written] {
+  clip-path: inset(0 100% 0 0);
+}
+
+.chart-why {
+  grid-column: 3;
+  max-width: 34em;
+  font-size: 17px;
+  line-height: 25px;
+}
+
+.chart-why strong,
+.red-end a {
+  font-weight: 800;
+}
+
+.red-end {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 7.4fr);
+  gap: 20px clamp(24px, 3vw, 56px);
+  padding-top: 40px;
+  border-top: 1.5px solid var(--rule);
+  font-size: clamp(18px, 1.5vw, 26px);
+  line-height: 1.42;
+}
+
+.red-end p {
+  max-width: 32em;
+  margin: 0;
+}
+
+.red-end a {
+  text-underline-offset: 4px;
+}
+
+.red-end a:hover {
+  text-decoration-thickness: 3px;
+}
+
+@media (scripting: none) {
+  .chart-hand [data-written] {
+    clip-path: none !important;
+  }
+}
+
+/* The graphite section. A sheet with two columns, and the text that comes out of it. */
+.reading {
+  --read-red: #ff6a5c;
+  position: relative;
+  background: var(--graphite-page);
+  color: var(--on-graphite);
+}
+
+.reading[data-live] .reading-track {
+  height: 270svh;
+}
+
+.reading-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: min(5svh, 48px) clamp(32px, 6vw, 110px);
+  min-height: 100svh;
+  padding: min(9svh, 84px) var(--edge) min(6svh, 60px);
+}
+
+.reading[data-live] .reading-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 540px;
+  overflow: clip;
+}
+
+.reading h2 {
+  grid-column: 1 / -1;
+  margin: 0 0 0 -0.04em;
+  font: 900 min(7.6vw, 14.5svh) / 0.94 var(--font-interface), sans-serif;
+  letter-spacing: -0.045em;
+}
+
+.reading h2 span {
+  display: block;
+}
+
+.reading-cursor {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  background: var(--red-page);
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
+.reading[data-live] .reading-cursor {
+  display: block;
+}
+
+.reading-sheet {
+  align-self: center;
+  padding: clamp(18px, 2.6vw, 44px) clamp(16px, 2.8vw, 48px);
+  background: #ecebe6;
+  color: #26282d;
+}
+
+.reading-sheet p {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 5fr);
+  gap: 0 20px;
+  margin: 0;
+  font: 500 clamp(14px, min(1.85vw, 3.2svh), 29px) / 2 var(--font-page), serif;
+}
+
+.reading-sheet p[data-heading] {
+  font-weight: 700;
+}
+
+.reading-sheet p:nth-child(4) {
+  margin-top: 0.7em;
+}
+
+.reading-sheet span {
+  width: max-content;
+}
+
+/* The way the cursor took. */
+.reading-sheet p::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.28em;
+  height: 2px;
+  background: #d3221a;
+  transform: scaleX(var(--read, 1));
+  transform-origin: 0 0;
+}
+
+.reading-result {
+  align-self: center;
+}
+
+.reading-result h3 {
+  margin: 0 0 10px;
+  font: 700 17px/24px var(--font-interface), sans-serif;
+  color: #a9a9a7;
+}
+
+.reading-result ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reading-result li {
+  font: 600 clamp(15px, min(1.9vw, 3.2svh), 30px) / 1.62 var(--font-interface), sans-serif;
+  white-space: nowrap;
+}
+
+.reading-result [data-copy] {
+  display: inline-block;
+  transition: color 700ms;
+}
+
+.reading-result [data-state="waiting"] {
+  opacity: 0;
+}
+
+.reading-result [data-state="waiting"],
+.reading-result [data-state="flying"] {
+  position: relative;
+  z-index: 1;
+  color: var(--read-red);
+}
+
+.reading-text {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: 20px clamp(32px, 6vw, 110px);
+  padding: 32px var(--edge) clamp(80px, 9vw, 150px);
+  font-size: clamp(18px, 1.5vw, 26px);
+  line-height: 1.42;
+}
+
+.reading-text p {
+  max-width: 32em;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .chart li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 18px 0 28px;
+  }
+
+  .chart li[data-roomy] {
+    padding-top: 44px;
+  }
+
+  .chart-line {
+    line-height: 1.5;
+  }
+
+  .chart-why {
+    grid-column: 1;
+  }
+
+  .red-end,
+  .reading-text {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reading[data-live] .reading-track {
+    height: 240svh;
+  }
+
+  .reading-stage {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    align-content: space-evenly;
+    gap: 22px;
+    padding-block: 28px;
+  }
+
+  .reading h2 {
+    font-size: min(12.6vw, 8.4svh);
+  }
+
+  .reading-sheet p {
+    font-size: clamp(14px, 3.9vw, 22px);
+    line-height: 1.9;
+  }
+
+  .reading-result li {
+    font-size: clamp(15px, 4.1vw, 23px);
+    line-height: 1.5;
+  }
+}

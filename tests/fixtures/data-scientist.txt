@@ -1,0 +1,32 @@
+Amara Okafor
+Data Scientist
+London, UK | +44 7700 900123 | amara.okafor@example.com | linkedin.com/in/amaraokafor | github.com/amara-ok
+
+SUMMARY
+Data scientist with four years in retail and energy. I turn untidy data into forecasts that buyers and engineers trust enough to act on.
+
+EXPERIENCE
+Data Scientist, Northgrid Energy
+Jan 2024 – Present
+• Build demand forecasts for 1.1 million homes in Python and Airflow, with an average error of 2.8%.
+• Work with control-room engineers to choose which 5 of 40 signals they see first in a storm.
+• Moved model training to scheduled jobs, so a retrain takes 20 minutes where it once took two days.
+
+Junior Data Scientist, Marlow Retail Group
+Sep 2021 – Dec 2023
+• Predicted weekly sales for 6,000 products with XGBoost and reduced waste of fresh food by 14%.
+• Ran 18 A/B tests on delivery messages and wrote the guide the marketing team uses to read results.
+• Explained models to buyers in monthly sessions, using three charts and no formulas.
+
+PROJECTS
+River levels in the Thames valley, 2023
+• Published an open dataset of 30 years of river levels, used in two university courses.
+
+SKILLS
+Languages: Python, SQL, R
+Libraries: pandas, scikit-learn, XGBoost, PyTorch
+Tools: Airflow, dbt, Docker, Git
+
+EDUCATION
+MSc Statistics, University of Leeds, 2020 – 2021
+BSc Mathematics, University of Lagos, 2016 – 2020

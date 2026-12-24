@@ -1,0 +1,450 @@
+/* The page of paper with the résumé on it. Double spaced, so there is room to write between the lines. */
+.paper {
+  --text-w: 560px;
+  --note-w: 252px;
+  position: relative;
+  width: calc(var(--text-w) + var(--note-w) + 152px);
+  max-width: 100%;
+  min-height: 1080px;
+  padding: 60px 36px 96px 64px;
+  background: var(--sheet);
+  color: var(--sheet-text);
+  outline: 1.5px solid var(--sheet-line);
+  outline-offset: -1.5px;
+  --button: var(--sheet-text);
+  --button-text: var(--sheet);
+  --button-hover: var(--red);
+}
+
+/* The ruled margin every school exercise book has. The editor writes to the right of it. */
+.paper[data-view="marked"]::before {
+  content: "";
+  position: absolute;
+  left: calc(64px + var(--text-w) + 32px);
+  top: 1.5px;
+  bottom: 1.5px;
+  width: 1.5px;
+  background: var(--red);
+  opacity: 0.6;
+}
+
+.page {
+  position: relative;
+  max-width: calc(var(--text-w) + var(--note-w) + 52px);
+}
+
+.line {
+  position: relative;
+  width: var(--text-w);
+  max-width: 100%;
+  min-height: 34px;
+  margin: 0;
+  font: 400 17px/34px var(--font-page), serif;
+  overflow-wrap: anywhere;
+  outline: none;
+  cursor: text;
+}
+
+/* A short bar shows which line has the caret. */
+.line:focus::after {
+  content: "";
+  position: absolute;
+  left: -18px;
+  top: 7px;
+  bottom: 5px;
+  width: 4px;
+  background: var(--sheet-text);
+}
+
+.line[data-roomy] {
+  padding-top: 9px;
+}
+
+/* Words above the first line of a section must not touch the rule under its heading. */
+.line[data-role="heading"] + .line[data-roomy] {
+  padding-top: 18px;
+}
+
+.line[data-role="name"] {
+  min-height: 52px;
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 48px;
+  letter-spacing: -0.02em;
+}
+
+.line[data-role="title"] {
+  font-size: 19px;
+  font-style: italic;
+}
+
+.line[data-role="contact"] {
+  font-size: 16px;
+  color: var(--sheet-soft);
+}
+
+.line[data-role="heading"] {
+  margin-top: 26px;
+  border-bottom: 1.5px solid var(--sheet-text);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.line[data-role="entry"] {
+  margin-top: 8px;
+  padding-right: 148px;
+  font-weight: 600;
+}
+
+.line[data-role="heading"] + .line[data-role="entry"] {
+  margin-top: 0;
+}
+
+.line[data-role="dates"] {
+  width: max-content;
+  max-width: 100%;
+  color: var(--sheet-soft);
+}
+
+.line[data-role="entry"] + .line[data-role="dates"] {
+  margin: -34px 0 0 auto;
+  margin-right: calc(100% - var(--text-w));
+}
+
+.line[data-role="detail"] {
+  font-style: italic;
+}
+
+.line[data-role="bullet"] {
+  padding-left: 20px;
+}
+
+.line[data-role="bullet"]::before {
+  content: "•";
+  position: absolute;
+  left: 2px;
+}
+
+.line:empty::before {
+  content: "Empty line";
+  color: var(--sheet-soft);
+  opacity: 0.7;
+}
+
+/* For people who do not want to wait for the pencil. */
+.page-hurry {
+  position: absolute;
+  z-index: 4;
+  right: 0;
+  top: -44px;
+  font-size: 15px;
+}
+
+/* Handwriting. Large, because it must be read as easily as print. */
+.insert,
+.note-hand {
+  color: var(--red);
+  font-family: var(--font-hand), cursive;
+}
+
+.insert {
+  position: absolute;
+  font-size: 26px;
+  line-height: 1;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.insert:not([data-done]),
+.note:not([data-done]) [data-written] {
+  clip-path: inset(0 100% 0 0);
+}
+
+.note {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: calc(var(--text-w) + 52px);
+  width: var(--note-w);
+  transition: transform 320ms var(--spring);
+}
+
+.note[data-open] {
+  z-index: 3;
+}
+
+.note-hand {
+  display: block;
+  width: 100%;
+  min-height: 34px;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  font-size: 28px;
+  line-height: 25px;
+  text-align: left;
+}
+
+.note-hand:hover [data-written] {
+  text-decoration: underline 2px;
+  text-underline-offset: 3px;
+}
+
+/* The open note: a slip of red paper, clipped to the edge of the page. */
+.slip {
+  position: relative;
+  width: 330px;
+  margin: 2px 0 6px -12px;
+  padding: 16px 18px 12px;
+  background: var(--red);
+  color: #fff;
+  font: 500 15px/22px var(--font-interface), sans-serif;
+  animation: slip-open 260ms var(--glide) both;
+}
+
+@keyframes slip-open {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.slip:focus {
+  outline: none;
+}
+
+.slip :focus-visible {
+  outline-color: #fff;
+}
+
+.slip p {
+  margin: 8px 0 0;
+}
+
+.slip-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.slip-head h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 23px;
+  letter-spacing: -0.01em;
+}
+
+.slip-close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin: -12px -14px -10px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+
+.slip-close:hover {
+  scale: 1.15;
+}
+
+.slip-quote {
+  font: italic 400 17px/23px var(--font-page), serif;
+}
+
+.slip-question {
+  font-weight: 700;
+}
+
+.slip-choices {
+  display: grid;
+  gap: 2px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.slip-choices button {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 0;
+  background: var(--paper);
+  color: var(--graphite);
+  text-align: left;
+  align-content: center;
+  transition: translate 180ms var(--glide), background-color 160ms, color 160ms;
+}
+
+.slip-choices strong {
+  font: 700 15px/20px var(--font-interface), sans-serif;
+}
+
+.slip-choices span {
+  font: 400 16.5px/22px var(--font-page), serif;
+}
+
+.slip-choices button:hover:not(:disabled) {
+  background: var(--graphite);
+  color: var(--paper);
+  translate: 4px 0;
+}
+
+.slip-choices button:active:not(:disabled) {
+  translate: 0 2px;
+}
+
+.slip-fill {
+  display: flex;
+  margin-top: 12px;
+}
+
+.slip-fill input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 12px;
+  border: 0;
+  background: var(--paper);
+  color: var(--graphite);
+  font: 400 17px/24px var(--font-page), serif;
+}
+
+.slip-fill button {
+  height: 46px;
+  padding: 0 14px;
+  border: 0;
+  background: var(--graphite);
+  color: var(--paper);
+  font-weight: 700;
+}
+
+.slip-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  margin-top: 6px;
+}
+
+.slip-foot .text-button {
+  font-size: 15px;
+}
+
+.slip-steps {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 -10px 0 auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.slip-steps button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+
+.slip-steps button:hover {
+  scale: 1.15;
+}
+
+/* Not enough room for a margin: the notes stand under their lines, and an open note comes up from the bottom. */
+@media (max-width: 1080px) {
+  .paper {
+    width: min(100%, 720px);
+    margin-inline: auto;
+  }
+
+  .paper[data-view="marked"]::before {
+    left: 34px;
+  }
+
+  .note {
+    position: static;
+    width: auto;
+    margin: -4px 0 4px 20px;
+    max-width: var(--text-w);
+  }
+
+  .note-hand {
+    width: auto;
+    min-height: 44px;
+  }
+
+  .slip {
+    position: fixed;
+    z-index: 30;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    max-height: 62svh;
+    margin: 0;
+    padding: 18px var(--edge) calc(10px + env(safe-area-inset-bottom));
+    overflow-y: auto;
+    animation-name: slip-rise;
+  }
+
+  @keyframes slip-rise {
+    from {
+      translate: 0 100%;
+    }
+    to {
+      translate: 0 0;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .paper {
+    min-height: 0;
+    padding: 34px 20px 72px 24px;
+    outline: 0;
+    border-block: 1.5px solid var(--sheet-line);
+  }
+
+  .paper[data-view="marked"]::before {
+    left: 9px;
+  }
+
+  .line {
+    font-size: 16.5px;
+    line-height: 32px;
+    min-height: 32px;
+  }
+
+  .line[data-role="name"] {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .line[data-role="contact"] {
+    font-size: 15.5px;
+    line-height: 28px;
+  }
+
+  .line[data-role="entry"] {
+    padding-right: 0;
+  }
+
+  .line[data-role="entry"] + .line[data-role="dates"] {
+    margin: -4px 0 0;
+  }
+
+  .line:focus::after {
+    left: -12px;
+  }
+}
